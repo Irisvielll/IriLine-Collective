@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "id": "latest_e4daf7d33d47",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "dek": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "body": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-17T15:55:52+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_5e5f07106023",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "dek": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "body": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-17T15:54:00+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_fab2d4342ea6",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+      "dek": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+      "body": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-17T14:42:20+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7882/live/15c92730-fa09-11f1-b462-6bbda1ac84cb.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "latest_a8cde5b0fd0c",
       "section": "latest",
       "sectionLabel": "Latest",
@@ -4453,51 +4498,6 @@
       "publishedAt": "2026-12-08T17:57:54+00:00",
       "sourceUrl": "https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys",
       "image": "https://source.unsplash.com/1600x900/?news&sig=sports_b776b38c8a7f",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_5606c1d12974",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Power Rankings: Best and worst teams after 13 weeks, plus X factors for the final stretch",
-      "dek": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and more.",
-      "body": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and more.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-08T17:57:54+00:00",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_5606c1d12974",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_ba604a30c7df",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Ranking the 9 most disappointing CFB teams of the 2026 season: Who leads the list?",
-      "dek": "Of the top 11 teams in the preseason AP poll, six fell way short of expectations. What went wrong? What's next?",
-      "body": "Of the top 11 teams in the preseason AP poll, six fell way short of expectations. What went wrong? What's next?",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-08T17:56:00+00:00",
-      "sourceUrl": "https://www.espn.com/college-football/story/_/id/50677459/2026-college-football-top-disappointing-teams",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_ba604a30c7df",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_fc6b28d53ef3",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Heisman race: Utah's Devon Dampier makes strong closing argument",
-      "dek": "Jeremiah Smith likely is out of reach, but the Utes QB had an amazing late-season push in our points race.",
-      "body": "Jeremiah Smith likely is out of reach, but the Utes QB had an amazing late-season push in our points race.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-08T17:56:00+00:00",
-      "sourceUrl": "https://www.espn.com/college-football/story/_/id/50714697/heisman-race-utah-devon-dampier",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_fc6b28d53ef3",
       "imageCredit": "Photo via Unsplash (free to use)"
     }
   ]
