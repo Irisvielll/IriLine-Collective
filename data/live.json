@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-19T10:48:33+00:00",
+  "generatedAt": "2026-12-19T15:41:44+00:00",
   "items": [
+    {
+      "id": "latest_19d5fb45d90c",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "dek": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "body": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-19T15:05:05+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_060af2479c81",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "dek": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "body": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-19T13:01:23+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
+      "imageCredit": "Image via original publisher"
+    },
     {
       "id": "latest_fe8e7746efa1",
       "section": "latest",
@@ -14,36 +44,6 @@
       "publishedAt": "2026-12-19T08:04:25+00:00",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_309b41b52f86",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "US says thousands of Somali refugees could be deported",
-      "dek": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "body": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-19T07:27:23+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_2a58502ed33d",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "dek": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "body": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-19T04:47:47+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
       "imageCredit": "Image via original publisher"
     }
   ]
