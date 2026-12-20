@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "latest_aa4576b9b719",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "dek": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "body": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-20T05:26:43+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_41b01f79cffc",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "dek": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and ",
+      "body": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-20T04:15:07+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "latest_bf4e51de5e42",
       "section": "latest",
       "sectionLabel": "Latest",
@@ -4468,36 +4498,6 @@
       "publishedAt": "2026-12-12T08:22:20+00:00",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50758980/uswnt-women-world-cup-draw-group-usa-sweden",
       "image": "https://source.unsplash.com/1600x900/?news&sig=sports_5053cceac015",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_0ed092146492",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Wetzel: Betting cases test leagues' fight against corruption",
-      "dek": "Wetzel says it's troubling that the NBA apparently knew of Jontay Porter's gambling back in 2021.",
-      "body": "Wetzel says it's troubling that the NBA apparently knew of Jontay Porter's gambling back in 2021.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-12T08:16:13+00:00",
-      "sourceUrl": "https://www.espn.com/espn/betting/story/_/id/50724364/betting-cases-test-fight-corruption",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_0ed092146492",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_c61773a588ff",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
-      "dek": "Fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of championship disappointment.",
-      "body": "Fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of championship disappointment.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-12T07:49:04+00:00",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_c61773a588ff",
       "imageCredit": "Photo via Unsplash (free to use)"
     }
   ]
