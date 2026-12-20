@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "latest_bf895e4f045a",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "dek": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "body": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-19T19:12:38+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_e38d62729d66",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "dek": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "body": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-19T19:07:20+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "sports_6123259a7454",
       "section": "sports",
       "sectionLabel": "Sports",
@@ -4469,36 +4499,6 @@
       "sourceUrl": "https://www.espn.com/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy",
       "image": "https://source.unsplash.com/1600x900/?news&sig=sports_6873248a2f10",
       "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "latest_3bfacee2ffb0",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-      "dek": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
-      "body": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-11T23:37:14+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12d3/live/5a8e6b80-f583-11f1-9aeb-93c1e64a38f2.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_f644a151c1a2",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
-      "dek": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
-      "body": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-11T23:09:01+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5872/live/40800b20-f553-11f1-a3b0-edb0cfb0b68a.jpg",
-      "imageCredit": "Image via original publisher"
     }
   ]
 }

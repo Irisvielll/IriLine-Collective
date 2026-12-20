@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-19T22:26:56+00:00",
+  "generatedAt": "2026-12-20T01:18:51+00:00",
   "items": [
+    {
+      "id": "latest_dd7c89ed4ab2",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "dek": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "body": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-20T00:49:44+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_85b987025d77",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "dek": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "body": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-19T23:05:29+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+      "imageCredit": "Image via original publisher"
+    },
     {
       "id": "latest_633d774ffe07",
       "section": "latest",
@@ -14,36 +44,6 @@
       "publishedAt": "2026-12-19T20:38:17+00:00",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_bf895e4f045a",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "dek": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "body": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-19T19:12:38+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_e38d62729d66",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "dek": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "body": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-19T19:07:20+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
       "imageCredit": "Image via original publisher"
     }
   ]
