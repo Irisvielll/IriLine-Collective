@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2026-12-21T22:41:45+00:00",
+  "generatedAt": "2026-12-22T03:31:16+00:00",
   "items": [
+    {
+      "id": "latest_5c8e64b890cf",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "dek": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "body": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-21T23:02:47+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
+      "imageCredit": "Image via original publisher"
+    },
     {
       "id": "latest_1ee2b4c97a5c",
       "section": "latest",
@@ -17,34 +32,19 @@
       "imageCredit": "Image via original publisher"
     },
     {
-      "id": "latest_7f0886fbf020",
-      "section": "latest",
-      "sectionLabel": "Latest",
+      "id": "sports_87c840bdb57c",
+      "section": "sports",
+      "sectionLabel": "Sports",
       "type": "REAL",
-      "category": "WORLD",
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "dek": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "body": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "category": "SPORTS",
+      "title": "Sources: Nike cuts ties with KD, in talks with LeBron over competing youth circuit",
+      "dek": "Nike terminated its partnership with Kevin Durant over his investment in a competing youth basketball league, a decision the Rockets' star called 'heartbreaking",
+      "body": "Nike terminated its partnership with Kevin Durant over his investment in a competing youth basketball league, a decision the Rockets' star called 'heartbreaking.'",
       "author": "IriLine Desk",
-      "publishedAt": "2026-12-21T19:58:49+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_da43421a0250",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "dek": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "body": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-21T18:58:37+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
-      "imageCredit": "Image via original publisher"
+      "publishedAt": "2026-12-21T20:37:01+00:00",
+      "sourceUrl": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
+      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_87c840bdb57c",
+      "imageCredit": "Photo via Unsplash (free to use)"
     }
   ]
 }
