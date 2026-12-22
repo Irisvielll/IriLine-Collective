@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "latest_f299e8d714ae",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "dek": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "body": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-22T17:24:24+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_f66ae70404a6",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "dek": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "body": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-22T17:11:51+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "latest_4736ddb72071",
       "section": "latest",
       "sectionLabel": "Latest",
@@ -4469,36 +4499,6 @@
       "sourceUrl": "https://www.espn.com/fantasy/football/story/_/id/50792782/facts-feelings-fantasy-advice-week-15",
       "image": "https://source.unsplash.com/1600x900/?news&sig=sports_d43307161327",
       "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_ec0faa454342",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Matchup rankings for Week 15: Should you trust Richardson, Smith, Prescott?",
-      "dek": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-      "body": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-16T18:56:50+00:00",
-      "sourceUrl": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_ec0faa454342",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "latest_9acffaa3ea7b",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-      "dek": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
-      "body": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-16T18:10:29+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9d2/live/ddd16cc0-c9b1-11f1-a04a-83cd2533e4f9.jpg",
-      "imageCredit": "Image via original publisher"
     }
   ]
 }
