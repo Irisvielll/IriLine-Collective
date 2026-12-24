@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "id": "latest_1d21dfdbfde2",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Why talk of US military action against Cuba is growing",
+      "dek": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "body": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-24T15:55:15+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_931b582cb4d3",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "dek": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "body": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-24T15:31:12+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_3ad1057cf2f7",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "dek": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "body": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-24T14:22:48+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "latest_66ac60b62caa",
       "section": "latest",
       "sectionLabel": "Latest",
@@ -4454,51 +4499,6 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
       "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_e4fa1d1a1176",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
-      "dek": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
-      "body": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-18T15:46:31+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9ea/live/63c4cce0-fae6-11f1-a992-c729a2a68608.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "sports_175f17651ecd",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "The USMNT wanted another big-name coach. Is Roberto Martinez the right pick?",
-      "dek": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martine",
-      "body": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to be the right choice?",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-18T15:40:56+00:00",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819788/usmnt-roberto-martinez-new-manager-reasons",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_175f17651ecd",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_18e748ef6718",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Sources: Pacers' Haliburton (hamstring) to miss extended time",
-      "dek": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania.",
-      "body": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-18T15:31:22+00:00",
-      "sourceUrl": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_18e748ef6718",
-      "imageCredit": "Photo via Unsplash (free to use)"
     }
   ]
 }
