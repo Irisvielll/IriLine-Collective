@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2026-12-25T01:35:49+00:00",
+  "generatedAt": "2026-12-25T08:07:12+00:00",
   "items": [
+    {
+      "id": "latest_e83c15990146",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "dek": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "body": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-25T05:56:40+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+      "imageCredit": "Image via original publisher"
+    },
     {
       "id": "latest_853ba80b35da",
       "section": "latest",
@@ -17,33 +32,18 @@
       "imageCredit": "Image via original publisher"
     },
     {
-      "id": "latest_ce86bfbe4218",
+      "id": "latest_2bbc65165110",
       "section": "latest",
       "sectionLabel": "Latest",
       "type": "REAL",
       "category": "WORLD",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "dek": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "body": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "dek": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "body": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
       "author": "IriLine Desk",
-      "publishedAt": "2026-12-24T20:56:02+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_7051d7c7db96",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "dek": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "body": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-24T20:54:43+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-25T00:22:28+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
       "imageCredit": "Image via original publisher"
     }
   ]
