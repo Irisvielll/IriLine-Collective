@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-25T15:43:41+00:00",
+  "generatedAt": "2026-12-25T20:54:53+00:00",
   "items": [
+    {
+      "id": "latest_387062d5072c",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "dek": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "body": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-25T19:26:38+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_cb09c09c5035",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "dek": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "body": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-25T16:09:00+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
+      "imageCredit": "Image via original publisher"
+    },
     {
       "id": "latest_151b67d0e904",
       "section": "latest",
@@ -14,36 +44,6 @@
       "publishedAt": "2026-12-25T14:55:53+00:00",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_90aff02431b9",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "China warns of global economic chaos over US chip law",
-      "dek": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "body": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-25T14:01:20+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_95a6ef938012",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "dek": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-      "body": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-25T13:26:26+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
       "imageCredit": "Image via original publisher"
     }
   ]

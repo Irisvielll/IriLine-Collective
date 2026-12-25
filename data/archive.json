@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "latest_90aff02431b9",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "China warns of global economic chaos over US chip law",
+      "dek": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "body": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-25T14:01:20+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_95a6ef938012",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "dek": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+      "body": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-25T13:26:26+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "latest_e83c15990146",
       "section": "latest",
       "sectionLabel": "Latest",
@@ -58,6 +88,21 @@
       "publishedAt": "2026-12-25T00:09:13+00:00",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_6759dfd7519b",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "dek": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "body": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-25T00:02:53+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg",
       "imageCredit": "Image via original publisher"
     },
     {
@@ -4453,51 +4498,6 @@
       "publishedAt": "2026-12-18T23:37:36+00:00",
       "sourceUrl": "https://www.espn.com/college-football/story/_/id/50823484/wake-forest-hire-fresno-state-matt-entz-next-coach",
       "image": "https://source.unsplash.com/1600x900/?news&sig=sports_51966bde5b35",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_d387c63ad898",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "BYU ends Indiana's title defense, secures date with Georgia in CFP quarters",
-      "dek": "BYU scored four touchdowns in the first half, then played keep-away in the second half, and the Cougars outlasted Indiana 31-21 on Friday night in the opening g",
-      "body": "BYU scored four touchdowns in the first half, then played keep-away in the second half, and the Cougars outlasted Indiana 31-21 on Friday night in the opening game of the College Football Playoff, ending the Hoosiers' tenure as national champions.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-18T23:37:35+00:00",
-      "sourceUrl": "https://www.espn.com/college-football/story/_/id/50824248/byu-muzzles-indiana-secures-berth-cfp-quarterfinals",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_d387c63ad898",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_3dd6c7506473",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Russell tosses 4 TDs as Tide puts bow on season with Gasparilla Bowl win",
-      "dek": "Keelon Russell passed for 263 yards and four touchdowns, Trae'shawn Brown ran for 112 yards and No. 13 Alabama beat Cincinnati 37-27 in the Gasparilla Bowl.",
-      "body": "Keelon Russell passed for 263 yards and four touchdowns, Trae'shawn Brown ran for 112 yards and No. 13 Alabama beat Cincinnati 37-27 in the Gasparilla Bowl.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-18T23:37:35+00:00",
-      "sourceUrl": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_3dd6c7506473",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_47552f9c4873",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
-      "dek": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Dodgers and Giants had been able to do sin",
-      "body": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Dodgers and Giants had been able to do since 2023.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-18T23:37:35+00:00",
-      "sourceUrl": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_47552f9c4873",
       "imageCredit": "Photo via Unsplash (free to use)"
     }
   ]
