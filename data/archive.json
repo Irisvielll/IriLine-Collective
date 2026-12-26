@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "id": "latest_836ed3c6ec27",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "dek": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "body": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-26T18:27:47+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_cc276c3a5525",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "dek": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "body": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-26T18:18:43+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_c01ece5839ee",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "dek": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "body": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-26T16:14:23+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "latest_d8aad28a0ac3",
       "section": "latest",
       "sectionLabel": "Latest",
@@ -4453,51 +4498,6 @@
       "publishedAt": "2026-12-19T14:15:59+00:00",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50827833/erling-haaland-man-city-hull-arsenal",
       "image": "https://source.unsplash.com/1600x900/?news&sig=sports_7cfae74f2a81",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_1c0c23e8efa2",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "🔮 NFL Week 15 crystal ball: Five analysts make predictions, from upsets to TD scorers",
-      "dek": "A touchdown for Matthew Golden? Fantasy potential for Cade Otton? And the Commanders taking control of the NFC East? Let's predict 15 things for Week 15.",
-      "body": "A touchdown for Matthew Golden? Fantasy potential for Cade Otton? And the Commanders taking control of the NFC East? Let's predict 15 things for Week 15.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-19T14:15:59+00:00",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_1c0c23e8efa2",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_69bb8fb3a151",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Love and basketball: A'ja Wilson, Bam Adebayo are engaged, expecting first child",
-      "dek": "The sports power couple announced the addition of two new titles to their already stacked resume: fiancés and parents-to-be.",
-      "body": "The sports power couple announced the addition of two new titles to their already stacked resume: fiancés and parents-to-be.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-19T14:15:58+00:00",
-      "sourceUrl": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_69bb8fb3a151",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_5ab0d7396860",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Injury-ravaged Thunder lose Mitchell for year with torn ACL, MCL",
-      "dek": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee.",
-      "body": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-19T14:15:58+00:00",
-      "sourceUrl": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_5ab0d7396860",
       "imageCredit": "Photo via Unsplash (free to use)"
     }
   ]
