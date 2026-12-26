@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "id": "latest_d8aad28a0ac3",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "dek": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "body": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-26T13:50:26+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_4d4bb7c82c98",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "dek": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "body": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-26T08:34:20+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_f56981a5a242",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "dek": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "body": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-26T07:05:51+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "latest_f8ff97e1807b",
       "section": "latest",
       "sectionLabel": "Latest",
@@ -4453,51 +4498,6 @@
       "publishedAt": "2026-12-19T14:15:58+00:00",
       "sourceUrl": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
       "image": "https://source.unsplash.com/1600x900/?news&sig=sports_5ab0d7396860",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_e99884de3c69",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Patriots QB DeVito questionable for MNF with rib injury",
-      "dek": "Patriots quarterback Tommy DeVito is questionable for Monday night's game against the Chiefs with a rib injury.",
-      "body": "Patriots quarterback Tommy DeVito is questionable for Monday night's game against the Chiefs with a rib injury.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-19T14:15:58+00:00",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_e99884de3c69",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_4234ac991788",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Poll: NFL scouts split on Manning as first-rounder if Texas QB opts to go pro",
-      "dek": "With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if ",
-      "body": "With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if he went pro.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-19T14:15:58+00:00",
-      "sourceUrl": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_4234ac991788",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_8b4602d026a9",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Vols RB Bishop exits with injury after starting CFP showdown vs. Iowa",
-      "dek": "Tennessee's DeSean Bishop, the SEC's leading rusher with 1,215 yards, was injured in the first quarter of the Volunteers' College Football Playoff game vs. Iowa",
-      "body": "Tennessee's DeSean Bishop, the SEC's leading rusher with 1,215 yards, was injured in the first quarter of the Volunteers' College Football Playoff game vs. Iowa.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-19T14:15:58+00:00",
-      "sourceUrl": "https://www.espn.com/college-football/story/_/id/50827088/tennessee-rb-desean-bishop-return-vs-iowa-cfp",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_8b4602d026a9",
       "imageCredit": "Photo via Unsplash (free to use)"
     }
   ]
