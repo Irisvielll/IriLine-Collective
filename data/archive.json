@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "latest_5c6b9a518d35",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "dek": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "body": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-27T00:03:03+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_c4999bcc7b72",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "dek": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+      "body": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-26T23:06:43+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "latest_fed2cf525723",
       "section": "latest",
       "sectionLabel": "Latest",
@@ -4468,36 +4498,6 @@
       "publishedAt": "2026-12-19T17:17:00+00:00",
       "sourceUrl": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
       "image": "https://source.unsplash.com/1600x900/?news&sig=sports_4b45834dc241",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_6b6f88c9e32c",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Montana QB Ah Yat taking 9,509 passing yards, 96 TDs to transfer portal",
-      "dek": "Montana quarterback Keali'i Ah Yat, who has 9,509 career passing yards and 96 touchdowns in four seasons, plans to enter the transfer portal.",
-      "body": "Montana quarterback Keali'i Ah Yat, who has 9,509 career passing yards and 96 touchdowns in four seasons, plans to enter the transfer portal.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-19T17:17:00+00:00",
-      "sourceUrl": "https://www.espn.com/college-football/story/_/id/50829758/montana-qb-kealii-ah-yat-enter-transfer-portal",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_6b6f88c9e32c",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_1a96eca4548f",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Sources: Knicks coaches, staffers have now all received rings",
-      "dek": "All Knicks coaches and staffers have now received their 2026 NBA championship rings after months of delay, sources told ESPN.",
-      "body": "All Knicks coaches and staffers have now received their 2026 NBA championship rings after months of delay, sources told ESPN.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-19T17:17:00+00:00",
-      "sourceUrl": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_1a96eca4548f",
       "imageCredit": "Photo via Unsplash (free to use)"
     }
   ]
