@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "latest_42f8f8bd74be",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "dek": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "body": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-27T16:09:39+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "latest_f904532cbb48",
       "section": "latest",
       "sectionLabel": "Latest",
@@ -4483,21 +4498,6 @@
       "publishedAt": "2026-12-20T01:15:27+00:00",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_dd7c89ed4ab2",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "dek": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-      "body": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-20T00:49:44+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png",
       "imageCredit": "Image via original publisher"
     }
   ]
