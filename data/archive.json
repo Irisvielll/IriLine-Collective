@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "latest_c107fe9fb041",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "dek": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+      "body": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-28T12:07:00+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_3c442ee91374",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "dek": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "body": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-28T10:58:53+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "latest_4c68a6ea79b6",
       "section": "latest",
       "sectionLabel": "Latest",
@@ -4469,36 +4499,6 @@
       "sourceUrl": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
       "image": "https://source.unsplash.com/1600x900/?news&sig=sports_1e7cef7669d4",
       "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_ed649f9559a0",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Transfer rumors, news: Real Madrid, Bayern eye Liverpool's Szoboszlai",
-      "dek": "Liverpool midfielder Dominik Szoboszlai is a target for Bayern Munich and Real Madrid. Transfer Talk has the latest.",
-      "body": "Liverpool midfielder Dominik Szoboszlai is a target for Bayern Munich and Real Madrid. Transfer Talk has the latest.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-20T09:39:34+00:00",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_ed649f9559a0",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "latest_4c839b131579",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "dek": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "body": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-20T09:37:08+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
-      "imageCredit": "Image via original publisher"
     }
   ]
 }
