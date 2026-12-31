@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "id": "latest_3107503c5639",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+      "dek": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+      "body": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-31T11:19:18+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_9a6fa192484f",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "dek": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "body": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-31T11:08:35+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4bdb/live/096f76c0-0502-11f2-b462-6bbda1ac84cb.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_1e6b3f29fffb",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "dek": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "body": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-31T10:52:37+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "latest_05b936ca1803",
       "section": "latest",
       "sectionLabel": "Latest",
@@ -4454,51 +4499,6 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg",
       "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_f66ae70404a6",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "dek": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "body": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-22T17:11:51+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "sports_5f0a11aa873b",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Chelsea desperately need help in the winter transfer window",
-      "dek": "If Chelsea are going to transform into Premier League contenders in the transfer window, they should copy Aston Villa.",
-      "body": "If Chelsea are going to transform into Premier League contenders in the transfer window, they should copy Aston Villa.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-22T17:03:30+00:00",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_5f0a11aa873b",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_6bbe4540a058",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "Are refs trying to help certain Premier League teams win? What the data says",
-      "dek": "The referees in the Premier League are clearly biased against certain teams and try to help other teams. Uh, right?",
-      "body": "The referees in the Premier League are clearly biased against certain teams and try to help other teams. Uh, right?",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-22T17:03:29+00:00",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_6bbe4540a058",
-      "imageCredit": "Photo via Unsplash (free to use)"
     }
   ]
 }
