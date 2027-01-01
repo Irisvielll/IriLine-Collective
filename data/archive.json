@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "id": "latest_f98e7f950aef",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "dek": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "body": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-31T23:49:15+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_3a5b7fcc3677",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "dek": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "body": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-31T22:01:34+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_3ccf670547e9",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "dek": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied k",
+      "body": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "author": "IriLine Desk",
+      "publishedAt": "2026-12-31T21:46:27+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "latest_4a6f35264814",
       "section": "latest",
       "sectionLabel": "Latest",
@@ -4454,51 +4499,6 @@
       "sourceUrl": "https://www.espn.com/college-football/story/_/id/50809694/top-last-second-dramatic-endings",
       "image": "https://source.unsplash.com/1600x900/?news&sig=sports_7bc8e1060867",
       "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "sports_3fde0b9b13b2",
-      "section": "sports",
-      "sectionLabel": "Sports",
-      "type": "REAL",
-      "category": "SPORTS",
-      "title": "No panic: Miami has managed to stay calm in the clutch all season",
-      "dek": "Miami's win over Texas Tech was just the latest in a long string of chaotic victories.",
-      "body": "Miami's win over Texas Tech was just the latest in a long string of chaotic victories.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-22T20:42:46+00:00",
-      "sourceUrl": "https://www.espn.com/college-football/story/_/id/50849319/miami-hurricanes-first-round-clutch-cfp",
-      "image": "https://source.unsplash.com/1600x900/?news&sig=sports_3fde0b9b13b2",
-      "imageCredit": "Photo via Unsplash (free to use)"
-    },
-    {
-      "id": "latest_7ea072646dc4",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "dek": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "body": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-22T20:13:34+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_9cde53a75af8",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "dek": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "body": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-22T20:04:03+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
-      "imageCredit": "Image via original publisher"
     }
   ]
 }
