@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "id": "latest_2ddba383f444",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "dek": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "body": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "author": "IriLine Desk",
+      "publishedAt": "2027-01-02T08:23:17+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_91b8f3ffdcd5",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "dek": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "body": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "author": "IriLine Desk",
+      "publishedAt": "2027-01-02T06:53:12+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
+      "id": "latest_9d33709549fe",
+      "section": "latest",
+      "sectionLabel": "Latest",
+      "type": "REAL",
+      "category": "WORLD",
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "dek": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine",
+      "body": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "author": "IriLine Desk",
+      "publishedAt": "2027-01-02T06:01:22+00:00",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg",
+      "imageCredit": "Image via original publisher"
+    },
+    {
       "id": "latest_f3dafb2ebbda",
       "section": "latest",
       "sectionLabel": "Latest",
@@ -4453,51 +4498,6 @@
       "publishedAt": "2026-12-23T03:03:02+00:00",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_bb55c0946b52",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "dek": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-      "body": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-23T01:18:57+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_9082a5a29896",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "dek": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-      "body": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-23T00:36:26+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
-      "imageCredit": "Image via original publisher"
-    },
-    {
-      "id": "latest_fa130741dad8",
-      "section": "latest",
-      "sectionLabel": "Latest",
-      "type": "REAL",
-      "category": "WORLD",
-      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-      "dek": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-      "body": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-      "author": "IriLine Desk",
-      "publishedAt": "2026-12-23T00:24:28+00:00",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg",
       "imageCredit": "Image via original publisher"
     }
   ]
